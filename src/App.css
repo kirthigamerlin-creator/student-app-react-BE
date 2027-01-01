@@ -1,0 +1,309 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: auto;
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #25304b;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 6%;
+  background: #ffffff;
+  border-bottom: 1px solid #e9ebf3;
+  min-height: 80px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  width: 200px;
+  height: 65px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.app-badge {
+  color: #6958ec;
+  background: #f0eeff;
+  padding: 15px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h1 {
+  margin-bottom: 8px;
+}
+
+.page-heading p {
+  color: #929aaf;
+}
+
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.card {
+  background: white;
+  padding: 25px;
+  border: 1px solid #e9ebf3;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.stat-icon {
+  font-size: 25px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.purple {
+  background: #f0eeff;
+}
+
+.blue {
+  background: #eaf5ff;
+}
+
+.green {
+  background: #e9faf2;
+}
+
+.stat-card p {
+  color: #929aaf;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  margin: 5px 0;
+}
+
+.error {
+  font-size: 14px;
+  color: red;
+  padding: 10px;
+  background: #fff0f1;
+  margin-bottom: 5px;
+}
+
+.success {
+  font-size: 14px;
+  color: green;
+  padding: 10px;
+  background: #f0fff0;
+  margin-bottom: 5px;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.filters input,
+.filters select,
+.query-form input,
+.query-form select {
+  padding: 12px;
+  border: 1px solid #e2e5ef;
+  border-radius: 8px;
+  width: 100%;
+  min-width: 0;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-edit,
+.btn-delete {
+  border: none;
+  padding: 11px 16px;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background: #6958ec;
+  color: white;
+}
+
+.btn-secondary {
+  background: #eeeeff;
+  color: #6958ec;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filters input {
+  flex: 1;
+}
+
+.filters select {
+  max-width: 220px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+th {
+  background: #fafbfe;
+  color: #929aaf;
+  font-size: 12px;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.status.active {
+  background: #e6f9f0;
+  color: #26aa76;
+}
+
+.status.completed {
+  background: #e9f3ff;
+  color: #4a93d4;
+}
+
+.status.pending {
+  background: #fff4df;
+  color: #cc9a35;
+}
+
+.btn-edit {
+  background: #f0eeff;
+  color: #6958ec;
+  margin-right: 8px;
+}
+
+.btn-delete {
+  background: #fff0f1;
+  color: #d9566c;
+}
+
+.query-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.query-form > * {
+  flex: 1;
+  min-width: 140px;
+}
+
+.empty {
+  text-align: center;
+  color: #929aaf;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 4%;
+  }
+
+  .navbar-logo {
+    width: 100px;
+    height: 55px;
+  }
+
+  .stats-section,
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters select {
+    max-width: 100%;
+  }
+
+  .app-badge {
+    display: none;
+  }
+}
